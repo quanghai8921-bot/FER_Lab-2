@@ -3,7 +3,7 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Lab 1: Login Page"
+  title: "Lab 2: State and Navigation"
 };
 
 export default function RootLayout({
